@@ -1,0 +1,51 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body {
+    @apply bg-dark-bg text-dark-text;
+    margin: 0;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Oxygen',
+      'Ubuntu', 'Cantarell', 'Fira Sans', 'Droid Sans', 'Helvetica Neue',
+      sans-serif;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  code {
+    font-family: source-code-pro, Menlo, Monaco, Consolas, 'Courier New',
+      monospace;
+  }
+}
+
+@layer components {
+  .card {
+    @apply bg-dark-surface rounded-xl shadow-lg border border-dark-border p-6 transition-all hover:shadow-xl;
+  }
+
+  .btn-primary {
+    @apply bg-accent-pink hover:bg-pink-600 text-white font-medium px-6 py-2 rounded-lg transition-all duration-200 hover:scale-105;
+  }
+
+  .btn-secondary {
+    @apply bg-accent-teal hover:bg-teal-600 text-white font-medium px-6 py-2 rounded-lg transition-all duration-200;
+  }
+
+  .btn-outline {
+    @apply border-2 border-dark-border hover:border-accent-blue text-dark-text hover:text-accent-blue font-medium px-6 py-2 rounded-lg transition-all duration-200;
+  }
+
+  .badge {
+    @apply px-3 py-1 rounded-full text-xs font-medium;
+  }
+
+  .badge-core {
+    @apply bg-red-500/20 text-red-400 border border-red-500/30;
+  }
+
+  .badge-optional {
+    @apply bg-gray-500/20 text-gray-400 border border-gray-500/30;
+  }
+}
+
